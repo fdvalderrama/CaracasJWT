@@ -1,0 +1,6 @@
+@CaracasJWT_HostAddress = http://localhost:5070
+
+GET {{CaracasJWT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
